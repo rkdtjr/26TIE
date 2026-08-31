@@ -1,0 +1,9 @@
+# Minimal pip requirements for the uploaded .joblib AI inference models
+# Install with: pip install -r requirements_ai_minimal.txt
+
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.7.2
+joblib==1.5.2
+threadpoolctl==3.5.0

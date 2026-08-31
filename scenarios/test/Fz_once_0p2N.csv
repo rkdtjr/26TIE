@@ -1,0 +1,2 @@
+step_id,pose_name,axis,direction,motion_type,motion_axis,motion_sign,target_loadcell_n,hold_time_s,pre_wait_s
+1,pose_Fz,Fz,+,linear,Z,-,0.2,2.0,2.0
